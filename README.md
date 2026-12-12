@@ -209,4 +209,4 @@ runnable pipeline.
 Monty and the Thousand Brains Theory are the work of the **Thousand Brains Project** (formerly
 Numenta), released under the MIT License. This repository is an independent reproduction and
 research proposal, not affiliated with or endorsed by them. Written content and figures here are
-licensed **CC BY 4.0** (see [LICENSE](LICENSE)).
+licensed **CC BY 4.0** (see [LICENSE](LICENSE); copyright and prior-work attribution in [NOTICE](NOTICE)).
