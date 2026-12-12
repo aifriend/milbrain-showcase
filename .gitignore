@@ -7,7 +7,6 @@
 # Python helpers
 __pycache__/
 *.pyc
-.venv/
 
 # Local build / preview output
 _site/
