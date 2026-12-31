@@ -5,7 +5,7 @@ A research showcase: an independent, verified reproduction of **Monty** (the
 implementation of the neocortex), and a proposal to **grow** its architecture with an indirect
 developmental encoding instead of hand-designing it.
 
-**▶ Live interactive dashboard:** https://aifriend.github.io/milbrain-showcase/
+**▶ Live interactive dashboard:** https://milbrain.jafdl.com
 *(learned 3D reference-frame models · step-by-step evidence accumulation · per-object results · the N=5 variance study)*
 
 > **What this is and isn't.** This is a *functional* model of the cortical algorithm — reference
@@ -128,7 +128,7 @@ instead of hand-designed. Eight results are in, all pre-registered and reported 
 
 ## What you can explore
 
-- **[▶ Interactive dashboard](https://aifriend.github.io/milbrain-showcase/)** — the learned 3D
+- **[▶ Interactive dashboard](https://milbrain.jafdl.com)** — the learned 3D
   reference-frame object models (rotatable), evidence accumulating over sensorimotor steps as the
   correct object overtakes its competitors, the per-object recognition grid, and the variance study.
 - **[Theory — a neocortex research landscape](theory/neocortex-research-landscape.md)** — ten
