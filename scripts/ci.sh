@@ -2,7 +2,8 @@
 # CI gate for the milbrain showcase. Runs locally and in Actions: `bash scripts/ci.sh`
 #
 # This repo is the PUBLIC face of a private research project. `firebase deploy --only hosting --project jafdl-web`
-# publishes the page at milbrain.jafdl.com, and firebase.json lists the only files that go online. Its failure modes
+# publishes the page at milbrain.jafdl.com, and firebase.json lists the only files that go online. CNAME makes the old
+# address aifriend.github.io/milbrain-showcase forward there; firebase.json sends its article pages on to GitHub. Its failure modes
 # are not the private repo's: nothing here executes, so there is nothing to import-smoke. What can actually
 # go wrong is (1) a link that 404s for a reader, (2) malformed HTML on the served page, and (3) private
 # material leaking out of the implementation repo. All three were being checked by hand on every push.

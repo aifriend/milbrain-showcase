@@ -11,6 +11,13 @@
       "cp index.html LICENSE NOTICE _site/",
       "cp -R results/figures _site/results/"
     ],
+    "redirects": [
+      {
+        "regex": "/(?P<folder>results|theory|paper)/(?P<page>[a-z0-9-]+)\\.html",
+        "destination": "https://github.com/aifriend/milbrain-showcase/blob/main/:folder/:page.md",
+        "type": 301
+      }
+    ],
     "headers": [
       {
         "source": "**",
